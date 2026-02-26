@@ -1,0 +1,42 @@
+# Environment variables and config files with credentials
+.env
+.env.local
+config.php
+Includes/db.php
+Admin/includes/db.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+._*
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Node modules (if used)
+node_modules/
+
+# Composer dependencies (if used)
+vendor/
+composer.lock
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+cache/
+
+# Product images (may contain user data)
+Admin/product_images/
